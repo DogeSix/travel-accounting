@@ -1,11 +1,13 @@
-const CACHE_NAME = 'haoji-grid-pwa-v4';
+const CACHE_NAME = 'haoji-grid-pwa-v5';
 const ASSETS = [
   './',
   './index.html',
   './styles.css',
   './app.js',
   './manifest.json',
-  './icons/app-icon.svg'
+  './apple-touch-icon.png',
+  './icon-192.png',
+  './icon-512.png'
 ];
 
 self.addEventListener('install', event => {
@@ -26,15 +28,13 @@ self.addEventListener('fetch', event => {
   const req = event.request;
   if (req.method !== 'GET') return;
 
-  // Network-first for live exchange rate API, fallback silently
   if (req.url.includes('open.er-api.com')) {
     event.respondWith(fetch(req).catch(() => new Response('{}', { headers: { 'Content-Type': 'application/json' } })));
     return;
   }
 
-  // Cache-first with background refresh for instant offline airplane/abroad startup
   event.respondWith(
-    caches.match(req).then(cached => {
+    caches.match(req, { ignoreSearch: true }).then(cached => {
       const fetchPromise = fetch(req).then(networkResp => {
         if (networkResp && networkResp.status === 200 && req.url.startsWith(self.location.origin)) {
           const clone = networkResp.clone();

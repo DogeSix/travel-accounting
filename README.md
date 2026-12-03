@@ -32,7 +32,7 @@
 本專案採 **零編譯純靜態離線 PWA 架構**，無須設定複雜伺服器或 Node 打包，上傳即用：
 
 1. 登入 GitHub 建立一個新的公開儲存庫（Repository，例如命名為 `haoji-money`）。
-2. 點擊 **uploading an existing file**，將本資料夾內的所有檔案（`index.html`、`styles.css`、`app.js`、`sw.js`、`manifest.json`、`.nojekyll`、`icons` 資料夾）直接拖曳上傳並按下 **Commit changes**。
+2. 點擊 **uploading an existing file**，將本資料夾內的所有檔案（`index.html`、`styles.css`、`app.js`、`sw.js`、`manifest.json`、`.nojekyll`、`apple-touch-icon.png`、`icon-192.png`、`icon-512.png`）全部選取並直接拖曳上傳，按下 **Commit changes**。
 3. 進入該儲存庫的 **Settings → Pages**，在 **Build and deployment → Branch** 選擇 `main`（資料夾 `/root`）並按 **Save**。
 4. 等待約 30～60 秒，即可獲得專屬手機網址 `https://<你的帳號>.github.io/haoji-money/`！
 

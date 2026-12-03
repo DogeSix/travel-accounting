@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="116" fill="#ECE8DF"/>
+  <rect x="28" y="28" width="456" height="456" rx="96" fill="#FAF8F4" stroke="#D4CEC0" stroke-width="8"/>
+  <!-- 3x3 Tactile Grid Emblem -->
+  <circle cx="148" cy="148" r="44" fill="#E5582E"/>
+  <circle cx="256" cy="148" r="44" fill="#3D8B99"/>
+  <circle cx="364" cy="148" r="44" fill="#DFB034"/>
+  <circle cx="148" cy="256" r="44" fill="#76A043"/>
+  <circle cx="256" cy="256" r="48" fill="#1F1D1A"/>
+  <path d="M256 232v48M232 256h48" stroke="#FAF8F4" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="364" cy="256" r="44" fill="#CE5A62"/>
+  <circle cx="148" cy="364" r="44" fill="#4377B8"/>
+  <circle cx="256" cy="364" r="44" fill="#D4893A"/>
+  <circle cx="364" cy="364" r="44" fill="#2A8567"/>
+</svg>
